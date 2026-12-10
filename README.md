@@ -2,4 +2,5 @@ This is a simple calculator built in bash as an introduction to bash's syntax an
 
 Run this command in your terminal to download my calculator:
 
-curl -O https://githubusercontent.com && bash calculator.sh
+curl -O https://github.com/JeffyDoo/Bashed-CalculatorRepo && bash calculator.sh
+
