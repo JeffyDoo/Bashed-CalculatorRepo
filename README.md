@@ -1,6 +1,6 @@
-# Bash Calculator
+# Calculator (It's no longer simple)
 
-Bash Calculator is a custom command-line calculator built entirely in `bash` for the [Hack Club](https://hackclub.com) program [Bashed](https://hackclub.com).
+Bash Calculator is a custom command-line calculator built entirely in bash for the [Hack Club](https://hackclub.com) program [Bashed](https://hackclub.com).
 
 ### Features
 Bash Calculator evaluates full scientific math expressions via `bc -l`, persists custom variables across sessions in `vars-for-calculator.txt`, and records every calculation to a timestamped log in `receipt-for-calculator.txt`.
@@ -10,9 +10,9 @@ Bash Calculator evaluates full scientific math expressions via `bc -l`, persists
 ### Installation and Setup
 Before running Bash Calculator, clone the repository and make `calculator.sh` executable:
 
-`git clone https://github.com`
-`cd Bashed-CalculatorRepo`
-`chmod +x calculator.sh`
+1. `git clone https://github.com/JeffyDoo/Bashed-CalculatorRepo.git`
+2. `cd Bashed-CalculatorRepo`
+3. `chmod +x calculator.sh`
 
 To launch the calculator, run this command:
 
@@ -21,7 +21,7 @@ To launch the calculator, run this command:
 ---
 
 ### Requirements
-You must have `bash` and `bc` installed on your system. `mlocate` or `plocate` (`locate`) is optional—if unavailable, Bash Calculator automatically falls back to `find`.
+You must have `bash` and `bc` installed on your system. `mlocate` or `plocate` (`locate`) is optional—if unavailable, the calculator automatically falls back to `find`.
 
 ---
 
