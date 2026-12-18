@@ -1,6 +1,6 @@
 # Calculator (It's no longer simple)
 
-Bash Calculator is a custom command-line calculator built entirely in bash for the [Hack Club](https://hackclub.com) program [Bashed](https://hackclub.com).
+Bash Calculator is a custom command-line calculator built entirely in bash for the [Hack Club](https://hackclub.com) program [Bashed](https://bashed.hackclub.com).
 
 ### Features
 Bash Calculator evaluates full scientific math expressions via `bc -l`, persists custom variables across sessions in `vars-for-calculator.txt`, and records every calculation to a timestamped log in `receipt-for-calculator.txt`.
